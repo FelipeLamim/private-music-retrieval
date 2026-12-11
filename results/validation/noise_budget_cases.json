@@ -1,0 +1,119 @@
+{
+  "method": "BFV invariant noise budget before evaluation, after evaluation, and after one modulus switch; exact recovery checked in both response states",
+  "seed_base": 20261211,
+  "trials": 5,
+  "records": 10,
+  "slots_per_record": 4096,
+  "value_range_inclusive": [
+    1,
+    65536
+  ],
+  "selection_rule": "(trial * 2) % records",
+  "environment": {
+    "python": "3.10.22",
+    "numpy": "1.26.4",
+    "tenseal": "0.3.14"
+  },
+  "rows": [
+    {
+      "trial": 0,
+      "mode": "selector",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 29,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 0,
+      "mode": "expanded",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 23,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 1,
+      "mode": "selector",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 29,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 1,
+      "mode": "expanded",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 23,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 2,
+      "mode": "selector",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 29,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 2,
+      "mode": "expanded",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 22,
+      "switched": 12,
+      "exact": true
+    },
+    {
+      "trial": 3,
+      "mode": "selector",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 29,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 3,
+      "mode": "expanded",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 22,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 4,
+      "mode": "selector",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 29,
+      "switched": 13,
+      "exact": true
+    },
+    {
+      "trial": 4,
+      "mode": "expanded",
+      "records": 10,
+      "fresh_min": 51,
+      "fresh_max": 51,
+      "evaluated": 23,
+      "switched": 13,
+      "exact": true
+    }
+  ]
+}

@@ -104,6 +104,10 @@ units. The shipped WAV files and manifest hashes define the reference dataset. U
 --rerender` to compare with a fresh render; a mismatch must be investigated rather than silently
 replacing the reference hashes. Retain `requirements.lock` for reproducible installation.
 
+Regenerated E3/E4 manifest references and their generation commands are in
+[results/catalog_reference/](results/catalog_reference/README.md). They are separate from the
+original campaign manifests; the 200 WAV files can be regenerated.
+
 ## Experiments and results
 
 ```bash
@@ -116,6 +120,10 @@ source ./env.sh
 For a new run, replace the final path with the directory printed by `bench.sh`. Analysis writes
 summaries to `results/summary/` and figures to `results/figures/`; use `--out` and `--figures` to
 choose separate output directories and preserve the published results.
+
+Generate the report tables from the published summaries with
+`python experiments/make_tex_tables.py`; output goes to `results/report_tables/`.
+The generator uses `results/summary/*.json` and `results/sealpir/summary.json`.
 
 | Plan | Purpose |
 |---|---|
@@ -151,6 +159,12 @@ playback are separate measurements. E6 emulates bandwidth only, without latency 
 bash scripts/test.sh --all       # includes the full-length-track test
 bash scripts/demo.sh --once      # retrieves and verifies a full track, then stops both services
 ```
+
+After `source ./env.sh`, the complementary BFV noise-budget cases can be rerun with
+`.venv/bin/python validation/noise_budget_cases.py --out results/validation/noise_budget_cases.json`.
+The [published JSON](results/validation/noise_budget_cases.json) records five seeded sets of ten
+records, selector and expanded queries, and exact recovery before and after modulus switching.
+Encryption uses fresh randomness, so measured noise budgets can vary by a bit between runs.
 
 The demo checks the recovered PCM against the catalog hash. The standard tests generate their
 own auxiliary audio fixtures and do not require local legacy files.

@@ -42,7 +42,6 @@ thesis/build/
 /scripts/build_thesis.sh
 /scripts/install_tectonic.sh
 /scripts/capture_ui_figures.sh
-/experiments/make_tex_tables.py
 /tests/browser/capture_ui_figures.py
 /bench/sealpir/fill_report_tables.py
 
